@@ -6,6 +6,6 @@
 
 ## External Resources
 
-### 🌐 [Website](https://jagrosh.com)
+### 🌐 [Website](https://essentials-bot.com)
 
-### 💀 [Discord Server](https://discord.bots.gg/)
+### 💀 [Discord Server](https://discord.gg/cQk2msf9pQ)
