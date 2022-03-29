@@ -1,6 +1,6 @@
 ### Welcome to the Essentials wiki!
 
-<img align="right" src="https://cdn.discordapp.com/avatars/240254129333731328/a7955ca7f5e6176f679cd3e4813b15fa.png?size=1024" style="border:20px solid;border-radius:50px;" height="200" width="200">
+<img align="right" src="https://cdn.discordapp.com/avatars/955262542471643196/0f03143f990f14cbd760311dd8603c6e.png?size=1024" style="border:20px solid;border-radius:50px;" height="200" width="200">
 
 ## [ℹ️ About](https://page.link)
 ## [🏃 Getting Started with Essentials](https://page.link)
