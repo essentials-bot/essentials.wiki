@@ -2,8 +2,8 @@
 
 <img align="right" src="https://cdn.discordapp.com/avatars/955262542471643196/0f03143f990f14cbd760311dd8603c6e.png?size=1024" style="border:20px solid;border-radius:50px;" height="200" width="200">
 
-## ℹ️ [[About]]
-## [🏃 Getting Started with Essentials](https://page.link)
+## ℹ️ [[About Essentials]]
+## 🏃 [[Getting Started with Essentials|Getting Started]]
 ## [📄️ All Commands Guide](https://page.link)
 
 ---
