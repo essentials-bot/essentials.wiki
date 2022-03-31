@@ -5,7 +5,7 @@
 ## ℹ️ [[About Essentials]]
 ## 🏃 [[Getting Started with Essentials]]
 ## 📄️ [[Command Reference]]
-
+### ➕ [[Essentials+]]
 
 ---
 
